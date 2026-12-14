@@ -640,6 +640,9 @@ footer {
     padding: 20px 0;
 }
 
+.attraction-description p{
+    margin: 12px;
+}
 
 
 .attraction-description a::after {
