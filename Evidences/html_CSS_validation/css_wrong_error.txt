@@ -1,0 +1,6 @@
+This validator has some limitation that's why error
+
+
+
+
+The warnings are for variables that are not declared in CSS file they are from HTML files. This is not a problem.. not error
