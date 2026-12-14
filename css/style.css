@@ -640,10 +640,6 @@ footer {
     padding: 20px 0;
 }
 
-.attraction-description p{
-    margin: 12px;
-}
-
 
 .attraction-description a::after {
     content: attr(data-map);
@@ -677,6 +673,7 @@ footer {
 .attraction-description p{
     text-align: justify;
     line-height: 1.6;
+    margin: 12px;
 }
 
 /* CATEGORY AND FAVOURITE */
