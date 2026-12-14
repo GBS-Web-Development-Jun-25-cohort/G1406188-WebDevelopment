@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+      <meta name="author" content="Nicolae Durbala">
+      <meta name="description" content="This page contains London attractions">
+      <link rel="stylesheet" href="../css/style.css">
+	   <title>London Attractions</title>
+ </head>
+ <body>
+       <!-- MENU and LOGO -->
+    <header>
+        <div id="logo"><a href="home.html"><img src="../media/logo.png" alt="Discover London logo"></a></div>
+        <nav>
+           <ul class="menu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="attractions.html" class="active">Attractions</a></li>
+            <li><a href="favourites.html">Favourites<span id="favourites-count" class="hide">0</span></a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+           </ul>
+        </nav>
+    </header>
+
+
+    <main id="attractions" class="attractions">
+       <h1>London Attractions</h1>
+       <form id="search-parrent">
+         <input type="text" id="atractions-search-input" placeholder="Search for attraction...">
+         <div class="search-attractions">
+            <div class="search-menu">
+               <p>Search by...</p>
+               <span class="arrow"></span>
+            </div>
+            <ul class="search-lists hide">
+               <li>
+                     <p>No category</p>
+               </li>
+               <li>
+                     <p>Art</p>
+               </li>
+               <li>
+                     <p>Family</p>
+               </li>
+               <li>
+                     <p>Museum</p>
+               </li>
+               <li>
+                     <p>Landscape</p>
+               </li>
+            </ul>
+        </div>
+      </form>
+      
+      <!-- If no search result -->
+         <h2 id="no-results" hidden>No attractions found. Please try another search.</h2>
+
+         <!-- Lightbox -->
+         <div id="lightbox" class="lightbox">
+
+            <button id="close-lightbox" class="close-lightbox">
+               &times;
+            </button>
+            <button id="prev-image" class="gallery-arrow">
+               &#10094;
+            </button>
+            <img id="lightbox-image" src="../media/national_gallery/national_gallery.jpg" alt="Selected attraction">
+            <button id="next-image" class="gallery-arrow">
+               &#10095; 
+            </button>
+
+         </div>
+
+
+
+
+         <div class="attractions-container">
+
+            <div class="attraction-card" data-name="National Gallery" data-category="art">
+               <div class="attraction-gallery">
+                  <!-- https://unsplash.com/photos/a-large-clock-mounted-to-the-side-of-a-building-oOlES2ADouM -->
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery2.jpg" alt="National Gallery Image">
+                  <!-- https://unsplash.com/photos/a-large-room-filled-with-lots-of-paintings-06azSKCjsbQ -->
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery.jpg" alt="National Gallery Image">
+                  <!-- https://unsplash.com/photos/woman-in-black-coat-standing-in-front-of-paintings-1xp5VxvyKL0 -->
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery3.jpg" alt="National Gallery London">   
+                  <!-- https://unsplash.com/photos/black-fireplace-in-front-of-white-concrete-building-NoudTdLc844 -->  
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery4.jpg" alt="National Gallery Image">  
+                  <!-- https://unsplash.com/photos/a-large-building-with-a-fountain-in-front-of-it-tEWxU5hvS9c -->
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery5.jpg" alt="National Gallery Image">  
+                  <!-- https://unsplash.com/photos/man-in-blue-long-sleeve-shirt-standing-beside-statue-xSzXYSOZro8 -->
+                     <img class="attraction-image" src="../media/national_gallery/national_gallery6.jpg" alt="National Gallery Image">   
+                  <!-- https://unsplash.com/photos/a-woman-looking-at-a-painting-in-a-museum-plfA9pvVjO8 -->
+                   <img class="attraction-image" src="../media/national_gallery/national_gallery7.jpg" alt="National Gallery Image">
+                  <!-- https://unsplash.com/photos/a-young-boy-standing-in-front-of-a-painting-of-the-birth-of-jesus-VJu7Ifs1_UU -->
+                   <img class="attraction-image" src="../media/national_gallery/national_gallery8.jpg" alt="National Gallery Image">   
+               </div>
+                  
+               <div class="attraction-description">
+                     <!-- <h2>National Gallery</h2> -->
+                     <a href="https://www.google.com/maps/place/National+Gallery/@51.508929,-0.1308739,17z/data=!3m1!4b1!4m6!3m5!1s0x487604ce176ac979:0x42af85654e23a0b4!8m2!3d51.508929!4d-0.128299!16zL20vMHA4OGo?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>National Gallery</h2></a>
+                     <p><!-- https://en.wikipedia.org/wiki/National_Gallery -->
+                        Art museum in Trafalgar Square in the City of Westminster,
+                        in Central London, England. Founded in 1824, it houses a
+                        collection of more than 2,300 paintings dating from the
+                        mid-13th century to 1900.
+
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Art</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div>  
+            
+            
+
+            <div class="attraction-card" data-name="Madame Tussauds" data-category="museum">
+               <div class="attraction-gallery">
+                     <!-- Photo: Rudolph A. Furtado
+                        Source: Wikimedia Commons
+                        License: Public Domain
+                        https://commons.wikimedia.org/wiki/File:'Madame_Tussauds'_in_London..jpg
+                        Licensing: I grant anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+                     -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds2.jpg" alt="Madame Tussauds Image"> 
+                  <!-- https://unsplash.com/photos/a-man-in-a-top-hat-and-black-jacket-kNyvx1Z_gho -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds_jackson.jpg" alt="Madame Tussauds Image"> 
+                  <!-- https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-wearing-a-tiara-CflXAVOx8Eg -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds3.jpg" alt="Madame Tussauds Image"> 
+                  <!-- https://unsplash.com/photos/the-president-of-the-united-states-barack-obama-WuOmlMnfRJo -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds.jpg" alt="Madame Tussauds Image">
+                  <!-- https://unsplash.com/photos/a-close-up-of-a-person-with-blonde-hair-7x1eYBfXrgI -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds_britney.jpg" alt="Madame Tussauds Image">
+                  <!--  -->
+                  <img class="attraction-image" src="../media/madame_tussauds/madame_tussauds_britney.jpg" alt="Madame Tussauds Image">
+               </div>
+                  
+               <div class="attraction-description">                     
+                     <a href="https://www.google.com/maps/place/Madame+Tussauds+Londra/@51.5230052,-0.1569882,17z/data=!3m1!4b1!4m6!3m5!1s0x48761ace52b89d81:0x26fdced3c04033a4!8m2!3d51.5230052!4d-0.1544133!16s%2Fm%2F05f3pf0?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>Madame Tussauds</h2></a>
+                     <p><!-- https://en.wikipedia.org/wiki/Madame_Tussauds -->
+                        Madame Tussauds is a wax museum founded in London in 1835 by the French wax 
+                        sculptor Marie Tussaud. One of the early main attractions was the Chamber of 
+                        Horrors, which appeared in advertising in 1843. A major tourist attraction in London since the Victorian era.
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Museum</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div>  
+
+
+
+
+
+
+            <div class="attraction-card" data-name="Winter Wonderland" data-category="Family">
+               <div class="attraction-gallery">
+                  <!-- https://unsplash.com/photos/lighted-tower-with-flag-of-united-kingdom-qw5uRiMU6Fw -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland.jpg" alt="Madame Tussauds Image"> 
+                  <!-- https://unsplash.com/photos/people-walking-on-amusement-park-during-nighttime-6owxrYobzMQ -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland2.jpg" alt="Winter Wonderland Image"> 
+                  <!-- https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-food-stand-SaOzbvAhawI -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland3.jpg" alt="Winter Wonderland Image"> 
+                  <!-- https://www.pexels.com/photo/ferris-wheel-on-funfair-14241811/ -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland4.jpg" alt="Winter Wonderland Image"> 
+                  <!-- https://www.pexels.com/photo/vibrant-carnival-scene-with-ferris-wheel-at-dusk-35483367/ -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland5.jpg" alt="Winter Wonderland Image"> 
+                  <!-- https://www.pexels.com/photo/large-illuminated-carousel-at-night-19798811/ -->
+                  <img class="attraction-image" src="../media/winter_wonderland/winter_wonderland6.jpg" alt="Winter Wonderland Image"> 
+               </div>
+                  
+               <div class="attraction-description">
+                     <a href="https://www.google.com/maps/place/Hyde+Park+Winter+Wonderland/@51.5081662,-0.160886,17z/data=!3m1!4b1!4m6!3m5!1s0x4876051cf45fc64f:0x1450b182a59ae02b!8m2!3d51.5081662!4d-0.1583111!16s%2Fg%2F11sc7f1gjk?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>Winter Wonderland</h2></a>
+                     <p><!-- https://en.wikipedia.org/wiki/Hyde_Park_Winter_Wonderland -->
+                        Hyde Park Winter Wonderland, commonly referred to simply as Winter Wonderland, 
+                        is a large annual Christmas winter wonderland fair held in Hyde Park, London, 
+                        from mid-November to early January. It features several festive markets, over 100 
+                        rides and attractions from across Europe, a Giant Wheel, numerous live shows, 
+                        including a circus, ice show, and live music, as well as numerous bars and 
+                        restaurants.
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Family</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div>  
+
+
+
+
+  
+
+            
+            <div class="attraction-card" data-name="Bubble Planet" data-category="Family">
+               <div class="attraction-gallery">
+                  <!-- https://newsroom.feverup.com/en-GB/assets/231543 -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet2.jpg" alt="Bubble Planet Image"> 
+                  <!-- https://newsroom.feverup.com/en-GB/assets/231543 -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet3.jpg" alt="Bubble Planet Image"> 
+                  <!-- https://newsroom.feverup.com/en-GB/assets/231543 -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet4.jpg" alt="Bubble Planet Image"> 
+                  <!-- https://newsroom.feverup.com/en-GB/assets/231543 -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet5.jpg" alt="Bubble Planet Image"> 
+                  <!-- https://newsroom.feverup.com/en-GB/assets/231543 -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet6.jpg" alt="Bubble Planet Image"> 
+                  <!-- Free Licence by Nicolae Durbala -->
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet7.png" alt="Bubble Planet Image"> 
+                  <img class="attraction-image" src="../media/bubble_planet/bubble_planet8.png" alt="Bubble Planet Image"> 
+               </div>
+                  
+               <div class="attraction-description">
+                     <a href="https://www.google.com/maps/place/Hyde+Park+Winter+Wonderland/@51.5081662,-0.160886,17z/data=!3m1!4b1!4m6!3m5!1s0x4876051cf45fc64f:0x1450b182a59ae02b!8m2!3d51.5081662!4d-0.1583111!16s%2Fg%2F11sc7f1gjk?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>Bubble Planet</h2></a>
+                     <p>
+                        This unique immersive experience features amazing themed rooms, giant bubble displays, interactive installations and fun photo 
+                        opportunities. Explore a magical environment filled with bright colours, playful surprises and 
+                        unforgettable moments. It's a perfect attraction for families, friends and anyone looking for a fun experience.
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Family</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div> 
+
+
+
+
+
+               <div class="attraction-card" data-name="Botanic Gardens, Kew" data-category="Landscape">
+                  <div class="attraction-gallery">
+                  <!--  Published on June 7, 2020
+                        Free to use under the Unsplash License 
+                        https://unsplash.com/photos/green-plants-inside-white-building-PSBOHyv2z7E-->
+                  <img class="attraction-image" src="../media/kew_gardens/kew_gardens.jpg" alt="Kew Gardens Image"> 
+                  <!-- Published on March 24, 2024
+                       Free to use under the Unsplash License 
+                       https://unsplash.com/photos/a-green-house-with-a-circular-garden-in-front-of-it-vy0fXcVGitQ-->
+                  <img class="attraction-image" src="../media/kew_gardens/kew_gardens2.jpg" alt="Kew Gardens Image">
+                  <!-- Published on September 24, 2024
+                        Free to use under the Unsplash License
+                        https://unsplash.com/photos/a-pond-with-a-boat-in-it-and-a-large-greenhouse-in-the-background-EKviAso6bZw -->
+                  <img class="attraction-image" src="../media/kew_gardens/kew_gardens3.jpg" alt="Kew Gardens Image"> 
+                  <!-- https://unsplash.com/photos/the-inside-of-a-building-with-a-lot-of-trees-inside-of-it-GPAKowCPdDo 
+                   Free to use under the Unsplash License -->
+                  <img class="attraction-image" src="../media/kew_gardens/kew_gardens4.jpg" alt="Kew Gardens Image"> 
+                  <!-- https://unsplash.com/photos/green-plant-near-white-spiral-staircase-fhuXbuIvFc8 -->
+                  <img class="attraction-image" src="../media/kew_gardens/kew_gardens5.jpg" alt="Kew Gardens Image">
+               </div>
+                  
+               <div class="attraction-description">
+                     <a href="https://www.google.com/maps/place/Royal+Botanic+Gardens,+Kew/@51.4787438,-0.2981479,17z/data=!3m1!4b1!4m6!3m5!1s0x48760dc5605b3443:0xd16f914f6291fb7e!8m2!3d51.4787438!4d-0.295573!16zL20vMDZrOXI?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>Royal Botanic Gardens</h2></a>
+                     <p><!-- https://en.wikipedia.org/wiki/Kew_Gardens -->
+                        Kew Gardens is a botanic garden in southwest London founded in 1759 that houses the "largest and most 
+                        diverse botanical and mycological collections in the world".[2] Its living collections include some of 
+                        the 27,000 taxa[3] curated by Royal Botanic Gardens, Kew, while the herbarium, one of the largest in the 
+                        world, has over 8.5 million preserved plant and fungal specimens.[4] The library contains more than 
+                        750,000 volumes, and the illustrations collection contains more than 175,000 prints and drawings of 
+                        plants. It is one of London's top tourist attractions and is a World Heritage Site.
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Landscape</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div> 
+
+
+
+
+
+
+            <div class="attraction-card" data-name="Tower of London" data-category="Landscape">
+               <div class="attraction-gallery">
+                  <!-- https://unsplash.com/photos/a-large-castle-with-a-bridge-going-through-it-18-ui7G2MNc
+                   Published on October 10, 2021
+                   Free to use under the Unsplash License-->
+                  <img class="attraction-image" src="../media/tower_london/tower_of_london1.jpg" alt="Tower of London Image"> 
+                  <!-- https://unsplash.com/photos/modern-skyscrapers-behind-historic-london-buildings-3fAQEsmSTaw -->
+                  <img class="attraction-image" src="../media/tower_london/tower_of_london2.jpg" alt="Tower of London Image"> 
+                  <!-- https://unsplash.com/photos/the-tower-of-london-with-cloudy-sky-Pwzzu3_6PO0 -->
+                  <img class="attraction-image" src="../media/tower_london/tower_of_london3.jpg" alt="Tower of London Image"> 
+                  <!-- https://unsplash.com/photos/white-concrete-bridge-over-river-KhyNeIjQNXQ -->
+                  <img class="attraction-image" src="../media/tower_london/tower_of_london4.jpg" alt="Tower of London Image"> 
+                  <!-- Free Licence by Nicolae Durbala -->
+                  <img class="attraction-image" src="../media/tower_london/tower_of_london5.jpg" alt="Tower of London Image">  
+               </div>
+                  
+               <div class="attraction-description">
+                     <a href="https://www.google.com/maps/place/Turnul+Londrei/@51.5081124,-0.0785242,17z/data=!3m1!4b1!4m6!3m5!1s0x48760349331f38dd:0xa8bf49dde1d56467!8m2!3d51.5081124!4d-0.0759493!16zL20vMDducW4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" data-map="See on map..." target="_blank"><h2>Tower of London</h2></a>
+                     <p><!-- https://en.wikipedia.org/wiki/Tower_of_London -->
+                        The Tower of London, officially His Majesty's Royal Palace and Fortress of the Tower of London, is a 
+                        historic citadel and castle on the north bank of the River Thames in London, England. It lies within the 
+                        London Borough of Tower Hamlets, which is separated from the eastern edge of the square mile of the City 
+                        of London by the open space known as Tower Hill. It was founded toward the end of 1066 as part of the 
+                        Norman Conquest. The White Tower, which gives the castle its name, was built by William the Conqueror in 
+                        1078 and was initially a resented symbol of oppression.
+                     </p>
+               </div>
+               <div class="attraction-info">
+                     <!-- https://icon-icons.com/ -->
+                     <p>Category: Landscape</p>
+                     <button title="favourite-btn" name="favourite-btn" class="favourite-btn" data-tooltip="Add to favourites"><svg viewBox="0 0 24 24" class="heart"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg></button>
+               </div>     
+            </div> 
+
+           
+            
+     
+            
+      </div>
+            
+      <!-- <button id="show-more">Show More</button> -->
+      </main>
+
+
+
+
+        <!-- FOOTER -->        
+    <footer>
+      <div id="rights">
+         <p>© 2026 Global Banking School</p>
+         <p>All rights reserved</p>
+         <p>BY Nicolae Durbala</p>
+         <p>With Love From Heart of London</p>
+      </div>
+      
+
+      <div id="footer_navigation">
+            <h2>Site Map</h2>
+            <nav>
+               <ul class="footer_menu">
+                  <li><a href="home.html">Home</a></li>
+                  <li><a href="attractions.html">Attractions</a></li>
+                  <li><a href="favourites.html">Favourites</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+               </ul>
+            </nav>
+      </div>
+
+
+      <div id="social_media">
+         <h2>LET'S CONNECT</h2>
+           <div class="social_links">
+            <!-- https://www.youtube.com/watch?v=UQKWc2r_41U -->
+                  <!-- https://simpleicons.org/ -->
+            <a data-social="Facebook" style="--accent-color: blue" href="https://www.facebook.com/" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Facebook</title><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+            <a data-social="Instagram" style="--accent-color: #fe107c" href="https://www.instagram.com/" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+            <a data-social="TikTok" style="--accent-color: #38142a" href="https://www.tiktok.com/" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>TikTok</title><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+            <a data-social="Youtube" style="--accent-color: red" href="https://www.youtube.com/" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>YouTube</title><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+            <a data-social="X" style="--accent-color:black" href="https://x.com/" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>X</title><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+         </div>
+      </div>
+      
+
+      <div class="contact">
+         <h2>Contact</h2>
+         <p><strong>Email:</strong> cyberme2025@yahoo.com</p>
+         <p><strong>Phone:</strong> +447440001112</p>
+         <p><strong>Address:</strong> Flat 29 Burchell Road, SE15 2TS, London</p>
+      </div>
+    </footer>
+
+    <script src="../js/attractions.js"></script>
+    <script src="../js/favourites-count.js"></script>
+ </body>
+</html>
